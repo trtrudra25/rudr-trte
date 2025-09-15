@@ -1,1 +1,0 @@
-print("this is my first time using github git bash and vs code. wish me luck !")
